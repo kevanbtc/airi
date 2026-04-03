@@ -38,7 +38,7 @@
     "@guiiai/logg": "catalog:",
     "@proj-airi/server-shared": "workspace:^",
     "crossws": "^0.4.1",
-    "h3": "^1.15.4",
+    "h3": "^1.15.9",
     "listhen": "^1.9.0"
   }
 }
