@@ -14,11 +14,11 @@
   "dependencies": {
     "@browserbasehq/stagehand": "^2.4.4",
     "@guiiai/logg": "catalog:",
-    "@modelcontextprotocol/sdk": "^1.17.5",
+    "@modelcontextprotocol/sdk": "^1.26.0",
     "@moeru/std": "catalog:",
     "@proj-airi/server-sdk": "^0.7.2-beta.2",
     "dotenv": "^17.2.2",
-    "h3": "^1.15.4",
+    "h3": "^1.15.9",
     "listhen": "^1.9.0",
     "ofetch": "^1.4.1",
     "playwright": "^1.55.0",
